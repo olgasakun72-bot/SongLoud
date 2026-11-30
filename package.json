@@ -1,0 +1,24 @@
+{
+  "name": "songloud",
+  "version": "1.0.0",
+  "description": "Русскоязычный фронтенд-прототип музыкального сервиса: витрина с жанрами и поиском, непрерывный глобальный плеер, загрузка своих треков и обложек, избранное и плейлисты. Режим музыканта поддерживает разметку `[Am]слова [C]песни`, транспонирование, скрытие аккордов, размер шрифта и автоскролл.",
+  "scripts": {
+    "build": "esbuild auth.js --bundle --minify --outfile=auth.bundle.js",
+    "check": "node --check app.js && node --check auth.bundle.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/olgasakun72-bot/SongLoud.git"
+  },
+  "bugs": {
+    "url": "https://github.com/olgasakun72-bot/SongLoud/issues"
+  },
+  "homepage": "https://github.com/olgasakun72-bot/SongLoud#readme",
+  "dependencies": {
+    "@supabase/supabase-js": "^2.120.0"
+  },
+  "devDependencies": {
+    "esbuild": "^0.28.2"
+  },
+  "private": true
+}
