@@ -1,5 +1,5 @@
-// Only public project URL and publishable/anon key belong here. Never use a secret or service_role key.
+// Public project URL and publishable key; never use a secret or service_role key here.
 window.SONGLOUD_CONFIG = {
-  supabaseUrl: '',
-  supabasePublishableKey: ''
+  supabaseUrl: 'https://fhztaynewakwutpemmrl.supabase.co',
+  supabasePublishableKey: 'sb_publishable_negD78FNc-PbEexJlgSc7A_uwu8vH4c'
 };

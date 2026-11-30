@@ -3,8 +3,8 @@
   "version": "1.0.0",
   "description": "Русскоязычный фронтенд-прототип музыкального сервиса: витрина с жанрами и поиском, непрерывный глобальный плеер, загрузка своих треков и обложек, избранное и плейлисты. Режим музыканта поддерживает разметку `[Am]слова [C]песни`, транспонирование, скрытие аккордов, размер шрифта и автоскролл.",
   "scripts": {
-    "build": "esbuild auth.js --bundle --minify --outfile=auth.bundle.js",
-    "check": "node --check app.js && node --check auth.bundle.js"
+    "build": "esbuild app.js --bundle --minify --outfile=app.bundle.js",
+    "check": "node --check app.bundle.js"
   },
   "repository": {
     "type": "git",
