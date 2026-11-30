@@ -4,7 +4,8 @@
   "description": "Русскоязычный фронтенд-прототип музыкального сервиса: витрина с жанрами и поиском, непрерывный глобальный плеер, загрузка своих треков и обложек, избранное и плейлисты. Режим музыканта поддерживает разметку `[Am]слова [C]песни`, транспонирование, скрытие аккордов, размер шрифта и автоскролл.",
   "scripts": {
     "build": "esbuild app.js --bundle --minify --outfile=app.bundle.js",
-    "check": "node --check app.bundle.js"
+    "check": "node --check app.bundle.js",
+    "test": "node --test tests/*.test.mjs"
   },
   "repository": {
     "type": "git",
@@ -15,7 +16,8 @@
   },
   "homepage": "https://github.com/olgasakun72-bot/SongLoud#readme",
   "dependencies": {
-    "@supabase/supabase-js": "^2.120.0"
+    "@supabase/supabase-js": "^2.120.0",
+    "music-metadata": "^13.0.3"
   },
   "devDependencies": {
     "esbuild": "^0.28.2"
