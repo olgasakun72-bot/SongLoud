@@ -1,0 +1,2 @@
+import {test} from 'node:test';import assert from 'node:assert/strict';import {normalizeTheme} from '../custom-theme.mjs';
+test('validates malicious and out-of-range theme values',()=>{let t=normalizeTheme({blur:999,dim:-20,radius:500,color1:'red;display:none',shape:'bogus',vibe_value:999,vibe_label:'X'.repeat(80)});assert.equal(t.blur,20);assert.equal(t.dim,0);assert.equal(t.radius,32);assert.equal(t.color1,'#ffffff');assert.equal(t.shape,'circle');assert.equal(t.vibe_value,100);assert.equal(t.vibe_label.length,40)});
