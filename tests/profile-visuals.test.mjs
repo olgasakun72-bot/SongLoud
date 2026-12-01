@@ -1,0 +1,3 @@
+import {test} from 'node:test';import assert from 'node:assert/strict';import {bannerPresets,visualChoice,safeImage,backgroundOptions} from '../profile-visuals.mjs';
+test('gallery offers ten named styles and a custom option',()=>{assert.equal(Object.keys(bannerPresets).length,11);assert.equal(visualChoice('aurora',Object.keys(bannerPresets),'none'),'aurora');assert.equal(visualChoice('unknown',backgroundOptions,'banner'),'banner')});
+test('profile images reject unsafe URLs',()=>{assert.equal(safeImage('javascript:alert(1)'),null);assert.equal(safeImage('https://user:pass@example.com/a'),null);assert.equal(safeImage('https://example.com/p.png'),'https://example.com/p.png')});
